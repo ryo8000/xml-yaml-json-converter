@@ -12,7 +12,7 @@
   "author": "Ryo Hasegawa",
   "license": "MIT",
   "dependencies": {
-    "fast-xml-parser": "5.12.1",
+    "fast-xml-parser": "5.12.2",
     "js-yaml": "5.6.1"
   },
   "devDependencies": {
